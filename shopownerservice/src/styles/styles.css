@@ -1,0 +1,20 @@
+body {
+  background: linear-gradient(to right, #f8f9fa, #dbeafe);
+  font-family: "Poppins", sans-serif;
+}
+
+.card {
+  max-width: 600px;
+  margin: auto;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.btn {
+  border-radius: 20px;
+  font-weight: 500;
+}
